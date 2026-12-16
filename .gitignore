@@ -1,0 +1,16 @@
+/build/
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.zip
+*.log
+*.resume
+settings.json*
+.env
+.env.*
+Thumbs.db
+Desktop.ini
